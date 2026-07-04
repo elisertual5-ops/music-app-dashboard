@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signal — Sign-ups this week</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-icon">🎧</span>
+        <span class="brand-name">Signal</span>
+      </div>
+
+      <div class="nav-label">Data sources</div>
+      <nav class="nav" id="nav">
+        <a class="nav-item" href="#signup" data-view="signup">
+          <span class="nav-icon">📝</span>
+          <span class="nav-text">Sign Up</span>
+          <span class="nav-badge">3</span>
+        </a>
+        <a class="nav-item" href="#social" data-view="social">
+          <span class="nav-icon">🔥</span>
+          <span class="nav-text">Social</span>
+          <span class="nav-badge">6</span>
+        </a>
+        <a class="nav-item" href="#payments" data-view="payments">
+          <span class="nav-icon">💳</span>
+          <span class="nav-text">Payments</span>
+          <span class="nav-badge">$152</span>
+        </a>
+        <a class="nav-item" href="#support" data-view="support">
+          <span class="nav-icon">💬</span>
+          <span class="nav-text">Support</span>
+          <span class="nav-badge">7</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        Signups Jun 28–Jul 4<br />
+        Payments &amp; support Jun 22–28<br />
+        2026 · auto-generated
+      </div>
+    </aside>
+
+    <main class="main">
+      <!-- ============ SIGN UP VIEW ============ -->
+      <section class="view" id="view-signup">
+        <div class="page-eyebrow">Growth · Signups</div>
+        <h1 class="page-title">Sign-ups this week</h1>
+        <div class="page-sub">2026-07-04 → 2026-07-04 · 3 all-time · updated <span id="updated-at">7/4/2026, 1:46:47 PM</span></div>
+
+        <div class="kpi-row">
+          <div class="card kpi">
+            <div class="kpi-label">Signups</div>
+            <div class="kpi-value">3</div>
+            <div class="kpi-sub">vs last week: n/a</div>
+          </div>
+          <div class="card kpi">
+            <div class="kpi-label">Trial share</div>
+            <div class="kpi-value">33<span class="kpi-unit">%</span></div>
+            <div class="kpi-sub">1 trial · 1 free · 1 paid</div>
+          </div>
+          <div class="card kpi">
+            <div class="kpi-label">Top channel</div>
+            <div class="kpi-value">Tiktok</div>
+            <div class="kpi-sub">2 signups · 67% of week</div>
+          </div>
+          <div class="card kpi">
+            <div class="kpi-label">Attribution gap</div>
+            <div class="kpi-value">0<span class="kpi-unit">%</span></div>
+            <div class="kpi-sub">0 signups · source unknown</div>
+          </div>
+        </div>
+
+        <div class="card chart-card">
+          <div class="card-title">Daily signups — last 14 days</div>
+          <div class="card-sub">Live from the signups sheet.</div>
+          <div class="chart-wrap" id="chart"></div>
+          <div class="chart-tooltip" id="chart-tooltip" hidden></div>
+        </div>
+
+        <div class="bottom-grid">
+          <div class="card">
+            <div class="section-label">Plan mix</div>
+            <div class="plan-mix">
+              <div class="plan-box">
+                <div class="plan-count">1</div>
+                <div class="plan-name">Trial</div>
+              </div>
+              <div class="plan-box">
+                <div class="plan-count">1</div>
+                <div class="plan-name">Free</div>
+              </div>
+              <div class="plan-box">
+                <div class="plan-count">1</div>
+                <div class="plan-name">Paid</div>
+              </div>
+            </div>
+
+            <div class="section-label countries-label">Top countries</div>
+            <div class="countries" id="countries"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">Flags</div>
+            <div class="card-sub">Rule-based checks on live data.</div>
+            <div class="flag flag-watch">
+              <span class="flag-badge">Watch</span>
+              <div class="flag-body">
+                <div class="flag-headline">Channel concentration — Tiktok is 67% of signups.</div>
+                <div class="flag-detail">Above 45% — a single channel change could sharply cut growth. Diversify acquisition.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PLACEHOLDER VIEWS ============ -->
+      <section class="view" id="view-social" hidden>
+        <div class="page-eyebrow">Growth · Social</div>
+        <h1 class="page-title">Social this week</h1>
+        <div class="page-sub">6 events all-time</div>
+        <div class="card empty-card">Connect the social sheet to populate this view.</div>
+      </section>
+
+      <section class="view" id="view-payments" hidden>
+        <div class="page-eyebrow">Revenue · Payments</div>
+        <h1 class="page-title">Payments this week</h1>
+        <div class="page-sub">$152 all-time</div>
+        <div class="card empty-card">Connect the payments sheet to populate this view.</div>
+      </section>
+
+      <section class="view" id="view-support" hidden>
+        <div class="page-eyebrow">Care · Support</div>
+        <h1 class="page-title">Support this week</h1>
+        <div class="page-sub">7 tickets all-time</div>
+        <div class="card empty-card">Connect the support sheet to populate this view.</div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
